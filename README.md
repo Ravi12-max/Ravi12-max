@@ -62,7 +62,7 @@
 
 ## 📈 LeetCode Journey
 
-* 🏆 400+ Problems Solved
+* 🏆 500+ Problems Solved
 * 📚 Strong DSA Foundation
 * 🚀 Consistent Learning
 * 🎯 Preparing for Technical Interviews
