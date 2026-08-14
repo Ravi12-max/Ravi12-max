@@ -20,7 +20,7 @@
 
 🌱 Currently learning **Flask, Backend Development, Computer Networks, and System Design**
 
-🏆 Solved **400+ LeetCode Problems**
+🏆 Solved **500+ LeetCode Problems**
 
 🎯 Goal: Become a Skilled Software Engineer and Open Source Contributor
 
